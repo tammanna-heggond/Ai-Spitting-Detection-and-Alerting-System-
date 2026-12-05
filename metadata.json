@@ -1,0 +1,6 @@
+{
+  "name": "AI Spitting Detection & Alerting System",
+  "description": "Computer vision surveillance dashboard and alert management platform for detecting public spitting behavior and promoting urban hygiene.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
